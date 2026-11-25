@@ -1,6 +1,6 @@
 {
     "image": "library/telegraf",
-    "digest": "sha256:d900727dcf5a0dbd6da3fa5d4f7a616d7f3ec0ff8b31110b9bd14312b941784d",
+    "digest": "sha256:695045186c69152ff71827ec0c4f40216fb10491597af71c00195d98be8c39f2",
     "tags": [
         "latest",
         "1.40.3",
